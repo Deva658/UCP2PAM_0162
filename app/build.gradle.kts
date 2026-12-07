@@ -48,6 +48,11 @@ dependencies {
     // Navigation Compose & ViewModel
     implementation("androidx.navigation:navigation-compose:2.8.5")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+    implementation("androidx.compose.material:material-icons-extended:1.7.6")
+
+// Retrofit & OkHttp (Networking + JWT Interceptor)
+    implementation("com.squareup.retrofit2:retrofit:2.11.0")
+
 
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
