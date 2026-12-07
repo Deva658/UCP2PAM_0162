@@ -13,3 +13,7 @@ data berhasil masuk kedalam database
 halaman home
 
 <img width="413" height="858" alt="image" src="https://github.com/user-attachments/assets/44d98f95-43b2-44d6-a48b-a0a1ad14c0ad" />
+
+halaman tambah data hewan
+
+<img width="416" height="857" alt="image" src="https://github.com/user-attachments/assets/9225b447-ab80-49af-b76e-d59d0d9c67cc" />
