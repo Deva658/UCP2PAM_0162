@@ -47,7 +47,7 @@ dependencies {
 
     // Navigation Compose & ViewModel
     implementation("androidx.navigation:navigation-compose:2.8.5")
-
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
 
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
