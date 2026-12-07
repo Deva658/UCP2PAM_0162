@@ -28,3 +28,10 @@ edit data hewan pada tampilan mobile dan database
 <img width="407" height="857" alt="image" src="https://github.com/user-attachments/assets/fae92d9a-99fe-4e32-97ec-449b1ab6d810" />
 <img width="405" height="853" alt="image" src="https://github.com/user-attachments/assets/d3b2a98d-f396-4a7e-bdfd-b748355efbe7" />
 <img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/efd1ec38-9735-43de-8ac5-2fc5195114e7" />
+
+tampilan hapus data
+
+<img width="416" height="853" alt="image" src="https://github.com/user-attachments/assets/880513f8-8cba-402a-b21b-667d70c2cd90" />
+<img width="416" height="855" alt="image" src="https://github.com/user-attachments/assets/efeab4c5-8f38-40bf-838c-e53cf86d5b06" />
+<img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/9c68abcf-518d-44fa-8443-bceff3bc041d" />
+
