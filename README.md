@@ -17,3 +17,8 @@ halaman home
 halaman tambah data hewan
 
 <img width="416" height="857" alt="image" src="https://github.com/user-attachments/assets/9225b447-ab80-49af-b76e-d59d0d9c67cc" />
+
+data hewan bertambah dalam tampilan mobile dan database
+
+<img width="406" height="861" alt="image" src="https://github.com/user-attachments/assets/6e90e5cb-26a3-4e7d-999a-df36c83571dd" />
+<img width="1917" height="968" alt="image" src="https://github.com/user-attachments/assets/735b5570-85cc-4a0f-a2cb-9cf8073693d1" />
