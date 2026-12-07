@@ -22,3 +22,9 @@ data hewan bertambah dalam tampilan mobile dan database
 
 <img width="406" height="861" alt="image" src="https://github.com/user-attachments/assets/6e90e5cb-26a3-4e7d-999a-df36c83571dd" />
 <img width="1917" height="968" alt="image" src="https://github.com/user-attachments/assets/735b5570-85cc-4a0f-a2cb-9cf8073693d1" />
+
+edit data hewan pada tampilan mobile dan database
+
+<img width="407" height="857" alt="image" src="https://github.com/user-attachments/assets/fae92d9a-99fe-4e32-97ec-449b1ab6d810" />
+<img width="405" height="853" alt="image" src="https://github.com/user-attachments/assets/d3b2a98d-f396-4a7e-bdfd-b748355efbe7" />
+<img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/efd1ec38-9735-43de-8ac5-2fc5195114e7" />
