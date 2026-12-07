@@ -53,7 +53,8 @@ dependencies {
 // Retrofit & OkHttp (Networking + JWT Interceptor)
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
-
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
+    
 
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
